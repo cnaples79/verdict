@@ -221,7 +221,7 @@ The [security-state concurrency benchmarks](docs/benchmarks.md) record measured 
 
 ### Limiting what AI can do
 
-Semantic rate limits count application-defined action semantics—such as refunds per actor or high-value changes—not model tokens. This lets limits express the operation you actually need to control.
+Semantic rate limits count application-defined action semantics—such as refunds per actor or high-value changes—not model tokens. A limit is scoped by the capability, policy, and trusted application-defined binding, so independent actors or operations do not share a bucket. This lets limits express the operation you actually need to control.
 
 Measured SQLite and MySQL contention characteristics are in the [security-state concurrency benchmarks](docs/benchmarks.md).
 
